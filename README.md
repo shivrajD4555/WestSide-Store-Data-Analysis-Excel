@@ -53,3 +53,8 @@ This project focuses on analyzing WestSide Store's 2022 sales data using Microso
 
 ## Project Purpose
 This project demonstrates practical Excel skills for MIS reporting and data analysis, including data summarization, Pivot Tables, charts, dashboard creation, and business performance reporting.
+
+
+## Dashboard Preview
+
+![WestSide Store Dashboard](WestSide-Dashboard.png)
